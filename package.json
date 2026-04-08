@@ -1,0 +1,17 @@
+{
+  "name": "llm-proxy-api",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Bring-your-own-login browser proxy with Anthropic and OpenAI compatible frontends",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.js",
+    "login": "node src/index.js --login",
+    "inspect": "node src/index.js --inspect"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "playwright-core": "^1.53.0"
+  }
+}
